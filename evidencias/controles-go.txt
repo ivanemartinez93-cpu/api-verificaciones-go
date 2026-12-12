@@ -1,0 +1,11 @@
+Controles observados en entorno local Linux amd64
+go test -race -run Test -bench BenchmarkBatch -benchtime=3x ./...  PASS
+go vet ./...  PASS
+
+BenchmarkBatch/serial      3   123286027 ns/op
+BenchmarkBatch/cuatro      3    31410162 ns/op
+
+Condiciones: 8 consultas por lote con latencia individual simulada de
+15 ms. El benchmark comparte el mismo handler y cambia su cantidad
+de workers. La verificacion de persistencia y del protocolo HTTP
+usa PostgreSQL real y se adjunta en integracion.json.

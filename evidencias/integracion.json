@@ -1,0 +1,30 @@
+{
+  "environment": "Docker Compose, PostgreSQL local",
+  "parallel_creates": [
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201,
+    201
+  ],
+  "invalid_input": 400,
+  "missing": 404,
+  "duplicate": 409,
+  "update": 200,
+  "delete": 204,
+  "batch_in_input_order": true,
+  "batch_results": [
+    "found",
+    "missing",
+    "found",
+    "found"
+  ],
+  "persisted_after_api_restart": true
+}

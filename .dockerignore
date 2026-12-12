@@ -1,0 +1,5 @@
+.env
+.git
+.private
+evidencias
+__pycache__
